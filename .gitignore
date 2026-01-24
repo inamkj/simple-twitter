@@ -1,0 +1,45 @@
+# --------------------
+# Virtual Environment
+# --------------------
+.venv/
+venv/
+env/
+
+# --------------------
+# Python cache
+# --------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --------------------
+# Django specific
+# --------------------
+db.sqlite3
+db.sqlite3-journal
+*.log
+local_settings.py
+
+# --------------------
+# Media & Static
+# --------------------
+media/
+staticfiles/
+
+# --------------------
+# Environment variables
+# --------------------
+.env
+
+# --------------------
+# IDE / Editor
+# --------------------
+.vscode/
+.idea/
+
+# --------------------
+# OS junk
+# --------------------
+.DS_Store
+Thumbs.db
