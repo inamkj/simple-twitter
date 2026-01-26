@@ -43,9 +43,3 @@ def tweet_delete(request, tweet_id):
         return redirect('tweet_list')
     return render(request, 'tweet_confirm_delete.html', {'tweet':tweet})
 
-def tweet_(request, tweet_id):
-    tweet = get_object_or_404(Tweet, pk=tweet_id, user=request.user)
-    if request.method == 'POST':
-        tweet.delete()
-        return redirect('tweet_list')
-    return render(request, 'tweet_confirm_delete.html', {'tweet':tweet})
